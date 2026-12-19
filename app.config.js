@@ -1,10 +1,10 @@
 export default {
-  name: "Lime Media",
-  slug: "lime-media",
+  name: "School Compass",
+  slug: "school-compass",
   version: "1.0.0",
   orientation: "portrait",
-  icon: "./icon.png",
-  scheme: "limemedia",
+  icon: "./assets/images/icon.png",
+  scheme: "school-compass",
   userInterfaceStyle: "light",
   newArchEnabled: true,
   ios: {
@@ -12,38 +12,27 @@ export default {
   },
   android: {
     adaptiveIcon: {
-      foregroundImage: "./adaptive-icon.png",
+      foregroundImage: "./assets/images/adaptive-icon.png",
       backgroundColor: "#ffffff",
     },
     edgeToEdgeEnabled: true,
-    package: "com.limemedia.app",
+    package: "com.kennyakiiki.schoolcompass",
   },
   web: {
     bundler: "metro",
     output: "static",
-    favicon: "./favicon.png",
+    favicon: "./assets/images/favicon.png",
   },
-  plugins: [
-    "expo-router",
-    [
-      "expo-splash-screen",
-      {
-        image: "./splash-icon.png",
-        imageWidth: 200,
-        resizeMode: "contain",
-        backgroundColor: "#ffffff",
-      },
-    ],
-    "expo-web-browser",
-  ],
+  plugins: [],
   experiments: {
     typedRoutes: true,
   },
   extra: {
-    router: {},
+    router: {
+      origin: false,
+    },
     eas: {
-      projectId: "9b5a8a62-8b27-429a-9c9a7a33b5e5d3e",
+      projectId: "ffda4cfb-0e2e-4808-a6af-5c5e0a9cbbf5",
     },
   },
-  owner: "limemedia",
 };
