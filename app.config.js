@@ -1,7 +1,8 @@
 export default {
   expo: {
     name: "Akiiki Kenny App",
-    slug: "akiiki-kenny-app",
+    slug: "kenny-akiiki-app-2",
+owner: "kenny-arts",
     version: "1.0.0",
     orientation: "portrait",
     icon: "./assets/icon.png",
@@ -27,6 +28,11 @@ export default {
     },
     web: {
       favicon: "./assets/favicon.png"
+    } ,
+    extra: {
+  eas: {
+    projectId: "a7c14d22-f303-40ec-b026-7675028055a9"
+  }
     }
   }
 };
