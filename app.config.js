@@ -1,38 +1,49 @@
 export default {
-  expo: {
-    name: "Akiiki Kenny App",
-    slug: "kenny-akiiki-app-2",
-owner: "kenny-arts",
-    version: "1.0.0",
-    orientation: "portrait",
-    icon: "./assets/icon.png",
-    scheme: "akiikikennyapp",
-    userInterfaceStyle: "light",
-    newArchEnabled: true,
-    splash: {
-      image: "./assets/splash-icon.png",
-      resizeMode: "contain",
-      backgroundColor: "#ffffff"
+  name: "Lime Media",
+  slug: "lime-media",
+  version: "1.0.0",
+  orientation: "portrait",
+  icon: "./icon.png",
+  scheme: "limemedia",
+  userInterfaceStyle: "light",
+  newArchEnabled: true,
+  ios: {
+    supportsTablet: true,
+  },
+  android: {
+    adaptiveIcon: {
+      foregroundImage: "./adaptive-icon.png",
+      backgroundColor: "#ffffff",
     },
-    ios: {
-      supportsTablet: true,
-      bundleIdentifier: "com.kennyakiiki.app"
-    },
-    android: {
-      adaptiveIcon: {
-        foregroundImage: "./assets/adaptive-icon.png",
-        backgroundColor: "#ffffff"
+    edgeToEdgeEnabled: true,
+    package: "com.limemedia.app",
+  },
+  web: {
+    bundler: "metro",
+    output: "static",
+    favicon: "./favicon.png",
+  },
+  plugins: [
+    "expo-router",
+    [
+      "expo-splash-screen",
+      {
+        image: "./splash-icon.png",
+        imageWidth: 200,
+        resizeMode: "contain",
+        backgroundColor: "#ffffff",
       },
-      edgeToEdgeEnabled: true,
-      package: "com.kennyakiiki.app"
+    ],
+    "expo-web-browser",
+  ],
+  experiments: {
+    typedRoutes: true,
+  },
+  extra: {
+    router: {},
+    eas: {
+      projectId: "9b5a8a62-8b27-429a-9c9a7a33b5e5d3e",
     },
-    web: {
-      favicon: "./assets/favicon.png"
-    } ,
-    extra: {
-  eas: {
-    projectId: "a7c14d22-f303-40ec-b026-7675028055a9"
-  }
-    }
-  }
+  },
+  owner: "limemedia",
 };
