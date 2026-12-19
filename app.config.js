@@ -1,11 +1,11 @@
 export default {
-  name: "Lime Media",
-  slug: "lime-media",
+  name: "Kenny Akiiki",
+  slug: "Kenny-Akiiki-app",
   version: "1.0.0",
   orientation: "portrait",
   icon: "./assets/images/icon.png",
-  scheme: "limemedia",
-  userInterfaceStyle: "light",
+  scheme: "kennyakiikiapp",
+  userInterfaceStyle: "automatic",
   newArchEnabled: true,
   ios: {
     supportsTablet: true,
@@ -32,7 +32,7 @@ export default {
       origin: false,
     },
     eas: {
-      projectId: "3ed1d5cf-6e33-4f6e-85bb-0b0b8c6c47d1",
+      projectId: "a7c14d22-f303-40ec-b026-7675028055a9",
     },
   },
 };
