@@ -1,10 +1,10 @@
 export default {
-  name: "School Compass",
-  slug: "school-compass",
+  name: "Lime Media",
+  slug: "lime-media",
   version: "1.0.0",
   orientation: "portrait",
   icon: "./assets/images/icon.png",
-  scheme: "school-compass",
+  scheme: "limemedia",
   userInterfaceStyle: "light",
   newArchEnabled: true,
   ios: {
@@ -16,7 +16,7 @@ export default {
       backgroundColor: "#ffffff",
     },
     edgeToEdgeEnabled: true,
-    package: "com.kennyakiiki.schoolcompass",
+    package: "com.limemedia.app",
   },
   web: {
     bundler: "metro",
@@ -32,7 +32,7 @@ export default {
       origin: false,
     },
     eas: {
-      projectId: "ffda4cfb-0e2e-4808-a6af-5c5e0a9cbbf5",
+      projectId: "3ed1d5cf-6e33-4f6e-85bb-0b0b8c6c47d1",
     },
   },
 };
